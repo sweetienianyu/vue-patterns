@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+
+:root {
+  /* 极简博客配色：暖白底 + 深灰字 + Vue 绿点缀 */
+  --bg: #faf9f6;
+  --bg-card: #ffffff;
+  --bg-code: #1e1e1e;
+  --text: #1a1a1a;
+  --text-muted: #6b7280;
+  --text-soft: #9ca3af;
+  --border: #e8e6e0;
+  --border-soft: #f0eee8;
+  --accent: #42b883;
+  --accent-soft: rgba(66, 184, 131, 0.08);
+  --serif: "Charter", "Iowan Old Style", "Apple Garamond", "Baskerville",
+    "Songti SC", Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  --mono: "SF Mono", "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+}
+
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button { font-family: inherit; cursor: pointer; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #d4d2cc; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #c0bdb5; }
+::-webkit-scrollbar-track { background: transparent; }
+
+code, pre { font-family: var(--mono); }
+
+a { color: inherit; text-decoration: none; }

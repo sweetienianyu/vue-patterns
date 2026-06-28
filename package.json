@@ -1,0 +1,19 @@
+{
+  "name": "vue-advanced-playground",
+  "version": "1.0.0",
+  "description": "Vue.js 高级技巧展示网站 - 在线运行示例",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vue/compiler-sfc": "^3.4.21",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}
